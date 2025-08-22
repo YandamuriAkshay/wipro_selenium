@@ -1,0 +1,64 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="v7" parallel="false">
+
+  <!-- 7th: ParamTest -->
+  <test name="ParamTest">
+    <parameter name="url" value="https://google.com"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="v7.ParamTest"/>
+    </classes>
+  </test>
+
+  <!-- 8th: DependencyTest -->
+  <test name="DependencyTest">
+    <classes>
+      <class name="v7.DependencyTest"/>
+    </classes>
+  </test>
+
+  <!-- 9th: MultiThreadTest -->
+  <test name="MultiThreadTest">
+    <classes>
+      <class name="v7.MultiThreadTest"/>
+    </classes>
+  </test>
+
+  <!-- 10th: AssertionTest -->
+  <test name="AssertionTest">
+    <classes>
+      <class name="v7.AssertionTest"/>
+    </classes>
+  </test>
+
+  <!-- 11th: CrossBrowserTest (Runs on Chrome & Firefox) -->
+  <test name="ChromeTest">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="v7.CrossBrowserTest"/>
+    </classes>
+  </test>
+
+  <test name="FirefoxTest">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="v7.CrossBrowserTest"/>
+    </classes>
+  </test>
+  
+  <!-- Task 12: Test Suite Example -->
+  <test name="RegressionSuite">
+    <classes>
+      <class name="v7.LoginTest"/>
+      <class name="v7.HomeTest"/>
+    </classes>
+  </test>
+  
+  <!-- Task 15: Extent Report Test -->
+  <test name="ExtentReportTest">
+    <classes>
+      <class name="v7.ExtentReportTest"/>
+    </classes>
+  </test>
+
+</suite>

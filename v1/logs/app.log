@@ -1,0 +1,4 @@
+2025-08-20 10:32:43,917 [main] INFO  v1.AppTest - Initializing Browser
+2025-08-20 10:32:47,945 [main] INFO  v1.AppTest - Running first test
+2025-08-20 10:32:48,137 [main] INFO  v1.AppTest - Test Passed
+2025-08-20 10:32:48,292 [main] INFO  v1.AppTest - Closed Browser

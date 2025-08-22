@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="t14Suite">
+
+  <!-- Register listener -->
+  <listeners>
+    <listener class-name="t14.MyListener"/>
+  </listeners>
+
+  <!-- Run all classes in your package -->
+  <test name="ListenerDemo">
+    <classes>
+      <class name="t14.ListenerDemoTest"/>
+      <class name="t14.UsesDriver"/>
+      <class name="t14.ScreenshotUtil"/>
+    </classes>
+  </test>
+
+</suite>
